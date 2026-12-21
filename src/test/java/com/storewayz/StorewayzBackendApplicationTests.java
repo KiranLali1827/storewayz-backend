@@ -1,10 +1,10 @@
-package com.storevia;
+package com.storewayz;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class StoreviaBackendApplicationTests {
+class StorewayzBackendApplicationTests {
 
 	@Test
 	void contextLoads() {

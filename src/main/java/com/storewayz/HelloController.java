@@ -1,4 +1,4 @@
-package com.storevia;
+package com.storewayz;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
@@ -8,6 +8,6 @@ public class HelloController {
 
     @GetMapping("/hello")            // "When someone opens GET /hello, run this"
     public String hello() {
-        return "Hello Storevia! 🛒 Backend is alive.";
+        return "Hello StoreWayz! 🛒 Backend is alive.";
     }
 }

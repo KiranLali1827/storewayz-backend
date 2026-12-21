@@ -1,0 +1,13 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: storewayz-db
+    env_file: .env
+    ports:
+      - "5434:5432"
+    volumes:
+      - storewayz-data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  storewayz-data:

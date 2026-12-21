@@ -1,13 +1,13 @@
-package com.storevia;
+package com.storewayz;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class StoreviaBackendApplication {
+public class StorewayzBackendApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(StoreviaBackendApplication.class, args);
+		SpringApplication.run(StorewayzBackendApplication.class, args);
 	}
 
 }
